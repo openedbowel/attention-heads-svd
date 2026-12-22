@@ -1,0 +1,7 @@
+__pycache__/
+*.pkl
+*.txt
+!requirements.txt
+*.parquet
+figs/
+figures/

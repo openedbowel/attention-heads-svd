@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+jax
+torch==2.12.0
+transformers==5.27.1
+pyarrow
